@@ -1,0 +1,238 @@
+.districtSection {
+  padding: var(--space-4xl) 0 var(--space-4xl);
+}
+
+.sectionHeader {
+  text-align: center;
+  margin-bottom: var(--space-3xl);
+}
+
+.sectionLabel {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-sm);
+  font-family: var(--font-heading);
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--color-saffron-light);
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  margin-bottom: var(--space-md);
+}
+
+.sectionTitle {
+  font-size: clamp(1.8rem, 4vw, 2.8rem);
+  font-weight: 800;
+  margin-bottom: var(--space-md);
+}
+
+.sectionSubtitle {
+  font-size: 1.05rem;
+  color: var(--color-text-secondary);
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+/* Dropdown */
+.dropdownWrapper {
+  max-width: 560px;
+  margin: 0 auto var(--space-3xl);
+}
+
+.dropdownContainer {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.dropdownIcon {
+  position: absolute;
+  left: 1.25rem;
+  font-size: 1.2rem;
+  pointer-events: none;
+  z-index: 2;
+}
+
+.dropdown {
+  width: 100%;
+  padding: 1rem 3rem 1rem 3.2rem;
+  background: var(--glass-bg);
+  backdrop-filter: var(--glass-blur);
+  -webkit-backdrop-filter: var(--glass-blur);
+  border: var(--glass-border);
+  border-radius: var(--radius-lg);
+  color: var(--color-text-primary);
+  font-family: var(--font-body);
+  font-size: 1.05rem;
+  font-weight: 500;
+  appearance: none;
+  -webkit-appearance: none;
+  cursor: pointer;
+  outline: none;
+  transition: all var(--transition-base);
+}
+
+.dropdown:hover {
+  border-color: rgba(255, 107, 0, 0.3);
+  box-shadow: 0 4px 20px rgba(255, 107, 0, 0.08);
+}
+
+.dropdown:focus {
+  border-color: rgba(255, 107, 0, 0.5);
+  box-shadow: 0 0 0 3px rgba(255, 107, 0, 0.12);
+}
+
+.dropdown option {
+  background: #0F1F3A;
+  color: var(--color-text-primary);
+  padding: 0.5rem;
+}
+
+.dropdown optgroup {
+  color: var(--color-saffron-light);
+  font-weight: 700;
+  font-size: 0.9rem;
+}
+
+.dropdownArrow {
+  position: absolute;
+  right: 1.25rem;
+  font-size: 1.1rem;
+  color: var(--color-text-muted);
+  pointer-events: none;
+  transition: color var(--transition-base);
+}
+
+.dropdownContainer:hover .dropdownArrow {
+  color: var(--color-saffron-light);
+}
+
+/* Featured label */
+.featuredLabel {
+  text-align: center;
+  font-family: var(--font-heading);
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--color-text-secondary);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  margin-bottom: var(--space-xl);
+}
+
+/* Featured cards grid */
+.featuredGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: var(--space-lg);
+}
+
+.featuredCard {
+  position: relative;
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  text-decoration: none;
+  color: inherit;
+  transition: all var(--transition-spring);
+  border: var(--glass-border);
+  background: var(--glass-bg);
+}
+
+.featuredCard:hover {
+  transform: translateY(-8px) scale(1.02);
+  border-color: rgba(255, 107, 0, 0.4);
+  box-shadow: 0 16px 48px rgba(255, 107, 0, 0.15);
+}
+
+.featuredCardImage {
+  position: relative;
+  width: 100%;
+  height: 160px;
+  overflow: hidden;
+}
+
+.featuredCardImage img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform var(--transition-slow);
+  filter: saturate(0.85);
+}
+
+.featuredCard:hover .featuredCardImage img {
+  transform: scale(1.1);
+  filter: saturate(1);
+}
+
+.featuredCardOverlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, transparent 30%, rgba(10, 22, 40, 0.8) 100%);
+}
+
+.featuredCardContent {
+  padding: var(--space-lg);
+}
+
+.featuredCardName {
+  font-family: var(--font-heading);
+  font-size: 1.2rem;
+  font-weight: 700;
+  margin-bottom: 2px;
+}
+
+.featuredCardDivision {
+  font-size: 0.8rem;
+  color: var(--color-text-muted);
+  margin-bottom: var(--space-sm);
+}
+
+.featuredCardBadges {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.cardBadge {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 2px 10px;
+  border-radius: var(--radius-full);
+  font-size: 0.65rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.badgeActive {
+  background: rgba(255, 107, 0, 0.15);
+  color: var(--color-saffron-light);
+  border: 1px solid rgba(255, 107, 0, 0.25);
+}
+
+.badgePdf {
+  background: rgba(16, 185, 129, 0.15);
+  color: var(--color-accent-emerald);
+  border: 1px solid rgba(16, 185, 129, 0.25);
+}
+
+@media (max-width: 768px) {
+  .featuredGrid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: var(--space-md);
+  }
+
+  .featuredCardImage {
+    height: 120px;
+  }
+
+  .dropdown {
+    font-size: 0.95rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .featuredGrid {
+    grid-template-columns: 1fr;
+  }
+}

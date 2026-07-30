@@ -1,0 +1,307 @@
+.districtHero {
+  position: relative;
+  min-height: 50vh;
+  display: flex;
+  align-items: flex-end;
+  overflow: hidden;
+  padding-bottom: var(--space-3xl);
+}
+
+.districtHeroBg {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+}
+
+.districtHeroBg::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(10, 22, 40, 0.4) 0%, rgba(10, 22, 40, 0.95) 100%);
+  z-index: 1;
+}
+
+.districtHeroBgImage {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0.8;
+  filter: saturate(1.1);
+}
+
+.districtHeroContent {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 var(--space-xl);
+}
+
+.backLink {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-sm);
+  color: var(--color-text-secondary);
+  font-size: 0.9rem;
+  margin-bottom: var(--space-xl);
+  transition: color var(--transition-base);
+  text-decoration: none;
+}
+
+.backLink:hover {
+  color: var(--color-saffron-light);
+}
+
+.districtName {
+  font-size: clamp(2.5rem, 5vw, 4rem);
+  font-weight: 900;
+  margin-bottom: var(--space-sm);
+  animation: fadeInUp 0.6s ease both;
+}
+
+.districtMeta {
+  display: flex;
+  gap: var(--space-lg);
+  align-items: center;
+  flex-wrap: wrap;
+  animation: fadeInUp 0.6s ease 0.2s both;
+}
+
+.metaItem {
+  display: flex;
+  align-items: center;
+  gap: var(--space-xs);
+  color: var(--color-text-secondary);
+  font-size: 0.9rem;
+}
+
+.metaIcon {
+  color: var(--color-saffron);
+}
+
+/* Census Stats Grid */
+.censusSection {
+  padding: var(--space-3xl) 0;
+}
+
+.censusSectionTitle {
+  font-size: 1.6rem;
+  font-weight: 700;
+  margin-bottom: var(--space-xl);
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+}
+
+.censusSectionIcon {
+  color: var(--color-saffron);
+}
+
+.censusGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: var(--space-lg);
+  margin-bottom: var(--space-3xl);
+}
+
+.censusCard {
+  background: var(--glass-bg);
+  backdrop-filter: var(--glass-blur);
+  -webkit-backdrop-filter: var(--glass-blur);
+  border: var(--glass-border);
+  border-radius: var(--radius-lg);
+  padding: var(--space-xl) var(--space-lg);
+  text-align: center;
+  transition: all var(--transition-spring);
+  position: relative;
+  overflow: hidden;
+}
+
+.censusCard::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background: linear-gradient(90deg, var(--color-saffron), var(--color-gold));
+  opacity: 0;
+  transition: opacity var(--transition-base);
+}
+
+.censusCard:hover {
+  transform: translateY(-4px);
+  border-color: rgba(255, 107, 0, 0.3);
+}
+
+.censusCard:hover::after {
+  opacity: 1;
+}
+
+.censusCardIcon {
+  font-size: 1.5rem;
+  margin-bottom: var(--space-sm);
+}
+
+.censusCardValue {
+  font-family: var(--font-heading);
+  font-size: 2rem;
+  font-weight: 800;
+  background: linear-gradient(135deg, var(--color-saffron), var(--color-gold));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  margin-bottom: var(--space-xs);
+}
+
+.censusCardLabel {
+  font-size: 0.8rem;
+  color: var(--color-text-secondary);
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+/* About district */
+.aboutDistrictSection {
+  padding: 0 0 var(--space-3xl);
+}
+
+.aboutDistrictCard {
+  background: var(--glass-bg);
+  backdrop-filter: var(--glass-blur);
+  -webkit-backdrop-filter: var(--glass-blur);
+  border: var(--glass-border);
+  border-radius: var(--radius-lg);
+  padding: var(--space-2xl);
+}
+
+.aboutDistrictTitle {
+  font-size: 1.3rem;
+  font-weight: 700;
+  margin-bottom: var(--space-lg);
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+}
+
+.aboutDistrictText {
+  color: var(--color-text-secondary);
+  line-height: 1.9;
+  font-size: 1.02rem;
+}
+
+/* Demographics breakdown */
+.demographicsGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: var(--space-lg);
+  margin-bottom: var(--space-3xl);
+}
+
+.demoCard {
+  background: var(--glass-bg);
+  backdrop-filter: var(--glass-blur);
+  border: var(--glass-border);
+  border-radius: var(--radius-lg);
+  padding: var(--space-xl);
+}
+
+.demoCardTitle {
+  font-size: 0.85rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--color-saffron-light);
+  margin-bottom: var(--space-lg);
+}
+
+.demoRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: var(--space-sm) 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.demoRow:last-child {
+  border-bottom: none;
+}
+
+.demoLabel {
+  font-size: 0.9rem;
+  color: var(--color-text-secondary);
+}
+
+.demoValue {
+  font-family: var(--font-heading);
+  font-weight: 700;
+  color: var(--color-text-primary);
+}
+
+/* Coming soon full page */
+.comingSoonPage {
+  min-height: 70vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: var(--space-4xl) var(--space-xl);
+}
+
+.comingSoonEmoji {
+  font-size: 4rem;
+  margin-bottom: var(--space-xl);
+  animation: float 3s ease-in-out infinite;
+}
+
+.comingSoonTitle {
+  font-size: clamp(2rem, 4vw, 3rem);
+  font-weight: 800;
+  margin-bottom: var(--space-md);
+}
+
+.comingSoonText {
+  font-size: 1.1rem;
+  color: var(--color-text-secondary);
+  max-width: 500px;
+  margin-bottom: var(--space-2xl);
+}
+
+.backButton {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-sm);
+  padding: var(--space-md) var(--space-2xl);
+  background: linear-gradient(135deg, var(--color-saffron), var(--color-saffron-light));
+  color: white;
+  font-family: var(--font-heading);
+  font-weight: 700;
+  font-size: 1rem;
+  border-radius: var(--radius-full);
+  border: none;
+  text-decoration: none;
+  transition: all var(--transition-spring);
+  box-shadow: 0 4px 20px rgba(255, 107, 0, 0.3);
+}
+
+.backButton:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 30px rgba(255, 107, 0, 0.5);
+}
+
+@media (max-width: 768px) {
+  .districtHero {
+    min-height: 40vh;
+  }
+
+  .censusGrid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .demographicsGrid {
+    grid-template-columns: 1fr;
+  }
+}

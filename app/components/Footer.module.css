@@ -1,0 +1,119 @@
+.footer {
+  position: relative;
+  padding: var(--space-3xl) 0 var(--space-xl);
+  border-top: 1px solid rgba(255, 255, 255, 0.06);
+  z-index: 1;
+}
+
+.footerContent {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  gap: var(--space-xl);
+  margin-bottom: var(--space-2xl);
+}
+
+.footerBrand {
+  max-width: 350px;
+}
+
+.footerLogo {
+  font-family: var(--font-heading);
+  font-size: 1.3rem;
+  font-weight: 800;
+  margin-bottom: var(--space-sm);
+}
+
+.footerLogoAccent {
+  background: linear-gradient(135deg, var(--color-saffron), var(--color-gold));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.footerDesc {
+  font-size: 0.85rem;
+  color: var(--color-text-muted);
+  line-height: 1.7;
+}
+
+.footerLinks {
+  display: flex;
+  gap: var(--space-3xl);
+}
+
+.footerLinkGroup h4 {
+  font-family: var(--font-heading);
+  font-size: 0.8rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--color-text-secondary);
+  margin-bottom: var(--space-md);
+}
+
+.footerLinkGroup ul {
+  list-style: none;
+}
+
+.footerLinkGroup li {
+  margin-bottom: var(--space-sm);
+}
+
+.footerLinkGroup a {
+  font-size: 0.85rem;
+  color: var(--color-text-muted);
+  transition: color var(--transition-base);
+}
+
+.footerLinkGroup a:hover {
+  color: var(--color-saffron-light);
+}
+
+.footerBottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: var(--space-xl);
+  border-top: 1px solid rgba(255, 255, 255, 0.06);
+  flex-wrap: wrap;
+  gap: var(--space-md);
+}
+
+.footerCopyright {
+  font-size: 0.8rem;
+  color: var(--color-text-muted);
+}
+
+.footerSource {
+  font-size: 0.75rem;
+  color: var(--color-text-muted);
+}
+
+.footerSource a {
+  color: var(--color-saffron-light);
+  text-decoration: underline;
+  text-decoration-color: rgba(255, 107, 0, 0.3);
+  text-underline-offset: 3px;
+}
+
+.footerSource a:hover {
+  text-decoration-color: var(--color-saffron);
+}
+
+@media (max-width: 768px) {
+  .footerContent {
+    flex-direction: column;
+  }
+
+  .footerLinks {
+    flex-direction: column;
+    gap: var(--space-xl);
+  }
+
+  .footerBottom {
+    flex-direction: column;
+    text-align: center;
+  }
+}
