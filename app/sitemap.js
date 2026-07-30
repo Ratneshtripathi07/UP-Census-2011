@@ -1,7 +1,7 @@
 import { getAllSlugs } from '../data/districts';
 
 export default function sitemap() {
-  const baseUrl = 'https://up-census-2011.vercel.app';
+  const baseUrl = 'https://uttarpradeshcensus.vercel.app/';
   const slugs = getAllSlugs();
 
   const districtUrls = slugs.map((slug) => ({
