@@ -1,0 +1,55 @@
+.adWrapper {
+  width: 100%;
+  padding: var(--space-xl) 0 var(--space-lg);
+  position: relative;
+  z-index: 1;
+}
+
+.adCard {
+  background: var(--color-bg-card);
+  backdrop-filter: var(--glass-blur);
+  -webkit-backdrop-filter: var(--glass-blur);
+  border: 1px solid var(--color-border-glass);
+  border-radius: var(--radius-lg);
+  padding: var(--space-md);
+  text-align: center;
+  box-shadow: var(--glass-shadow);
+  transition: border-color var(--transition-base);
+  overflow: hidden;
+  max-width: 100%;
+}
+
+.adCard:hover {
+  border-color: rgba(255, 255, 255, 0.18);
+}
+
+.adLabel {
+  font-family: var(--font-heading);
+  font-size: 0.68rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  color: var(--color-text-muted);
+  margin-bottom: var(--space-sm);
+  opacity: 0.8;
+}
+
+.adContainer {
+  width: 100%;
+  min-height: 90px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+}
+
+@media (max-width: 768px) {
+  .adWrapper {
+    padding: var(--space-lg) 0 var(--space-md);
+  }
+
+  .adCard {
+    padding: var(--space-sm);
+    border-radius: var(--radius-md);
+  }
+}

@@ -1,9 +1,12 @@
 import Link from 'next/link';
+import AdBanner from './AdBanner';
 import styles from './Footer.module.css';
 
 export default function Footer() {
   return (
-    <footer className={styles.footer}>
+    <>
+      <AdBanner />
+      <footer className={styles.footer}>
       <div className="container">
         <div className={styles.footerContent}>
           <div className={styles.footerBrand}>
@@ -54,5 +57,6 @@ export default function Footer() {
         </div>
       </div>
     </footer>
+    </>
   );
 }

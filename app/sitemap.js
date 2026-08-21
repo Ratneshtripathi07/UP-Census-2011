@@ -1,21 +1,22 @@
-import { getAllSlugs } from '../data/districts';
+import { getAllDistricts } from '../data/districts';
+import { siteConfig } from '../data/seoKeywords';
 
 export default function sitemap() {
-  const baseUrl = 'https://uttarpradeshcensus.vercel.app/';
-  const slugs = getAllSlugs();
+  const baseUrl = siteConfig.url.replace(/\/$/, '');
+  const districts = getAllDistricts();
 
-  const districtUrls = slugs.map((slug) => ({
-    url: `${baseUrl}/district/${slug}`,
+  const districtUrls = districts.map((district) => ({
+    url: `${baseUrl}/district/${district.slug}`,
     lastModified: new Date(),
     changeFrequency: 'weekly',
-    priority: 0.8,
+    priority: district.hasPdf ? 0.9 : 0.85,
   }));
 
   return [
     {
       url: baseUrl,
       lastModified: new Date(),
-      changeFrequency: 'weekly',
+      changeFrequency: 'daily',
       priority: 1.0,
     },
     ...districtUrls,

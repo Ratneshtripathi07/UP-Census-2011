@@ -5,6 +5,7 @@
   align-items: flex-end;
   overflow: hidden;
   padding-bottom: var(--space-3xl);
+  padding-top: var(--space-2xl);
 }
 
 .districtHeroBg {
@@ -38,19 +39,29 @@
   padding: 0 var(--space-xl);
 }
 
-.backLink {
-  display: inline-flex;
+/* Breadcrumb navigation */
+.breadcrumb {
+  display: flex;
   align-items: center;
   gap: var(--space-sm);
-  color: var(--color-text-secondary);
-  font-size: 0.9rem;
-  margin-bottom: var(--space-xl);
-  transition: color var(--transition-base);
-  text-decoration: none;
+  color: var(--color-text-muted);
+  font-size: 0.85rem;
+  margin-bottom: var(--space-lg);
+  flex-wrap: wrap;
 }
 
-.backLink:hover {
+.breadcrumb a {
+  color: var(--color-text-secondary);
+  transition: color var(--transition-fast);
+}
+
+.breadcrumb a:hover {
   color: var(--color-saffron-light);
+}
+
+.breadcrumbCurrent {
+  color: var(--color-saffron-light);
+  font-weight: 600;
 }
 
 .districtName {
@@ -66,6 +77,7 @@
   align-items: center;
   flex-wrap: wrap;
   animation: fadeInUp 0.6s ease 0.2s both;
+  margin-bottom: var(--space-md);
 }
 
 .metaItem {
@@ -78,6 +90,34 @@
 
 .metaIcon {
   color: var(--color-saffron);
+}
+
+/* Rank Badges in Hero */
+.rankBadges {
+  display: flex;
+  gap: var(--space-sm);
+  flex-wrap: wrap;
+  margin-top: var(--space-sm);
+}
+
+.rankBadge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 12px;
+  border-radius: var(--radius-full);
+  font-size: 0.8rem;
+  font-weight: 700;
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  color: var(--color-text-primary);
+}
+
+.rankBadgeGold {
+  background: rgba(255, 215, 0, 0.15);
+  border-color: rgba(255, 215, 0, 0.4);
+  color: var(--color-gold);
 }
 
 /* Census Stats Grid */
@@ -163,6 +203,53 @@
   letter-spacing: 0.05em;
 }
 
+/* State Comparison Card */
+.comparisonSection {
+  margin-bottom: var(--space-3xl);
+}
+
+.comparisonCard {
+  background: var(--color-bg-card);
+  backdrop-filter: var(--glass-blur);
+  -webkit-backdrop-filter: var(--glass-blur);
+  border: 1px solid var(--color-border-glass);
+  border-radius: var(--radius-lg);
+  padding: var(--space-2xl);
+  box-shadow: var(--glass-shadow);
+}
+
+.comparisonTable {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: var(--space-md);
+}
+
+.comparisonTable th,
+.comparisonTable td {
+  padding: var(--space-md) var(--space-lg);
+  text-align: left;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+  font-size: 0.95rem;
+}
+
+.comparisonTable th {
+  font-family: var(--font-heading);
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--color-text-muted);
+}
+
+.diffPositive {
+  color: var(--color-accent-emerald);
+  font-weight: 700;
+}
+
+.diffNegative {
+  color: var(--color-accent-rose);
+  font-weight: 700;
+}
+
 /* About district */
 .aboutDistrictSection {
   padding: 0 0 var(--space-3xl);
@@ -240,56 +327,44 @@
   color: var(--color-text-primary);
 }
 
-/* Coming soon full page */
-.comingSoonPage {
-  min-height: 70vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  text-align: center;
-  padding: var(--space-4xl) var(--space-xl);
+/* Related Districts in Division */
+.relatedSection {
+  margin-bottom: var(--space-4xl);
 }
 
-.comingSoonEmoji {
-  font-size: 4rem;
-  margin-bottom: var(--space-xl);
-  animation: float 3s ease-in-out infinite;
+.relatedGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: var(--space-md);
 }
 
-.comingSoonTitle {
-  font-size: clamp(2rem, 4vw, 3rem);
-  font-weight: 800;
-  margin-bottom: var(--space-md);
-}
-
-.comingSoonText {
-  font-size: 1.1rem;
-  color: var(--color-text-secondary);
-  max-width: 500px;
-  margin-bottom: var(--space-2xl);
-}
-
-.backButton {
-  display: inline-flex;
-  align-items: center;
-  gap: var(--space-sm);
-  padding: var(--space-md) var(--space-2xl);
-  background: linear-gradient(135deg, var(--color-saffron), var(--color-saffron-light));
-  color: white;
-  font-family: var(--font-heading);
-  font-weight: 700;
-  font-size: 1rem;
-  border-radius: var(--radius-full);
-  border: none;
+.relatedCard {
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: var(--radius-md);
+  padding: var(--space-md);
   text-decoration: none;
-  transition: all var(--transition-spring);
-  box-shadow: 0 4px 20px rgba(255, 107, 0, 0.3);
+  color: inherit;
+  transition: all var(--transition-fast);
 }
 
-.backButton:hover {
-  transform: translateY(-3px);
-  box-shadow: 0 8px 30px rgba(255, 107, 0, 0.5);
+.relatedCard:hover {
+  background: rgba(255, 107, 0, 0.08);
+  border-color: rgba(255, 107, 0, 0.3);
+  transform: translateY(-2px);
+}
+
+.relatedName {
+  font-family: var(--font-heading);
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--color-text-primary);
+  margin-bottom: 4px;
+}
+
+.relatedMeta {
+  font-size: 0.78rem;
+  color: var(--color-text-muted);
 }
 
 @media (max-width: 768px) {
@@ -303,5 +378,11 @@
 
   .demographicsGrid {
     grid-template-columns: 1fr;
+  }
+
+  .comparisonTable th,
+  .comparisonTable td {
+    padding: var(--space-sm) var(--space-xs);
+    font-size: 0.85rem;
   }
 }
