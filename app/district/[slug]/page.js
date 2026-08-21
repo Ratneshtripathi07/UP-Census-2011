@@ -11,6 +11,7 @@ import { getDistrictKeywords, siteConfig } from '../../../data/seoKeywords';
 import Footer from '../../components/Footer';
 import ResourcesSection from '../../components/ResourcesSection';
 import FaqSection from '../../components/FaqSection';
+import DistrictImage from '../../components/DistrictImage';
 import { DistrictJsonLd } from '../../components/JsonLd';
 import styles from '../../components/DistrictPage.module.css';
 
@@ -142,12 +143,11 @@ export default async function DistrictPage({ params }) {
         {/* Hero Banner */}
         <section className={styles.districtHero}>
           <div className={styles.districtHeroBg}>
-            {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img
-              src={district.image || defaultImage}
+            <DistrictImage
+              src={district.image}
               alt={`${district.name} district landscape - UP Census 2011`}
               className={styles.districtHeroBgImage}
-              referrerPolicy="no-referrer"
+              fallbackChar={district.name.charAt(0)}
             />
           </div>
 

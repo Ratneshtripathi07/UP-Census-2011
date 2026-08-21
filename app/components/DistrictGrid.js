@@ -3,6 +3,7 @@
 import { useState, useMemo } from 'react';
 import Link from 'next/link';
 import { getAllDistricts } from '../../data/districts';
+import DistrictImage from './DistrictImage';
 import styles from './DistrictGrid.module.css';
 
 export default function DistrictGrid() {
@@ -131,18 +132,12 @@ export default function DistrictGrid() {
                   className={styles.featuredCard}
                 >
                   <div className={styles.featuredCardImage}>
-                    {district.image ? (
-                      /* eslint-disable-next-line @next/next/no-img-element */
-                      <img
-                        src={district.image}
-                        alt={`${district.name} district UP Census 2011`}
-                        referrerPolicy="no-referrer"
-                      />
-                    ) : (
-                      <div className={styles.placeholderImage}>
-                        {district.name.charAt(0)}
-                      </div>
-                    )}
+                    <DistrictImage
+                      src={district.image}
+                      alt={`${district.name} district UP Census 2011`}
+                      fallbackChar={district.name.charAt(0)}
+                      placeholderClassName={styles.placeholderImage}
+                    />
                   </div>
                   <div className={styles.featuredCardBody}>
                     <div className={styles.cardHead}>

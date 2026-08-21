@@ -1,4 +1,3 @@
-import Script from "next/script";
 import "./globals.css";
 import { globalSeoKeywords, siteConfig } from "../data/seoKeywords";
 
@@ -49,6 +48,9 @@ export const metadata = {
   },
   category: "Demographics & Government Statistics",
   classification: "Educational, Research, Government Data",
+  other: {
+    "google-adsense-account": "ca-pub-7473153533394813",
+  },
   robots: {
     index: true,
     follow: true,
@@ -68,11 +70,11 @@ export default function RootLayout({ children }) {
   return (
     <html lang="en" suppressHydrationWarning>
       <head>
-        <Script
+        <meta name="google-adsense-account" content="ca-pub-7473153533394813" />
+        <script
           async
           src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7473153533394813"
           crossOrigin="anonymous"
-          strategy="afterInteractive"
         />
       </head>
       <body suppressHydrationWarning>{children}</body>

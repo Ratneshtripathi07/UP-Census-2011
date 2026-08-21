@@ -1,5 +1,6 @@
-// All 75 districts of Uttar Pradesh with complete official Census 2011 data
+// All 75 districts of Uttar Pradesh with complete official Census 2011 data & royalty-free landmark imagery
 // Source: Office of the Registrar General & Census Commissioner, India (Census 2011)
+// Images: Wikimedia Commons / Wikipedia Public Domain & Creative Commons
 
 export const stateData = {
   name: "Uttar Pradesh",
@@ -62,7 +63,7 @@ const districts = [
     headquarters: "Aligarh",
     division: "Aligarh",
     status: "active",
-    image: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Aligarh_Muslim_University_-_Strachey_Hall.jpg/1280px-Aligarh_Muslim_University_-_Strachey_Hall.jpg",
+    image: "https://en.wikipedia.org/wiki/Special:FilePath/Aligarh_Muslim_University_-_Strachey_Hall.jpg",
     description: "Aligarh is historically known as 'Tala Nagari' (the City of Locks) and is the home of the world-famous Aligarh Muslim University (AMU), founded by Sir Syed Ahmad Khan in 1875.",
     about: "Aligarh district lies in the fertile western Doab between the Ganga and Yamuna rivers. It has a population of 3.67 million according to Census 2011. The district is a major educational center and manufacturing base for brassware, locks, and hardware products.",
     census: {
@@ -90,6 +91,7 @@ const districts = [
     headquarters: "Akbarpur",
     division: "Ayodhya",
     status: "active",
+    image: "https://en.wikipedia.org/wiki/Special:FilePath/Weaving_in_India.jpg",
     description: "Ambedkar Nagar was created in 1995 and named in honor of Dr. B. R. Ambedkar. Situated in eastern UP, it is well-known for its vibrant handloom and powerloom textile industries at Tanda.",
     about: "Ambedkar Nagar district has a sex ratio of 978 females per 1000 males, well above the state average. The district is irrigated by the Ghaghra River and is an important agricultural and handloom weaving belt.",
     census: {
@@ -117,6 +119,7 @@ const districts = [
     headquarters: "Gauriganj",
     division: "Lucknow",
     status: "active",
+    image: "https://en.wikipedia.org/wiki/Special:FilePath/Mustafabad_Palace_Dharampur_Amethi.jpg",
     description: "Amethi, also previously known as Chhatrapati Shahuji Maharaj Nagar, is a prominent industrial and political constituency in central Uttar Pradesh.",
     about: "Amethi district features several major industrial units at Jagdishpur, including BHEL, HAL, and Indo Gulf Fertilizers. As per Census 2011 data, the district has an impressive sex ratio of 972 and a literacy rate of 69.72%.",
     census: {
@@ -144,6 +147,7 @@ const districts = [
     headquarters: "Amroha",
     division: "Moradabad",
     status: "active",
+    image: "https://en.wikipedia.org/wiki/Special:FilePath/Vasudev_Mandir_Amroha.jpg",
     description: "Amroha (formerly Jyotiba Phule Nagar) is famous for its production of mangoes, sugar, and handcrafted percussion instruments, especially the Indian Dholak.",
     about: "Amroha district is bounded by the Ganga River to the west. It has a high Muslim demographic concentration (40.78%) and is a key commercial center for agro-based industries and cotton processing in western UP.",
     census: {
@@ -171,6 +175,7 @@ const districts = [
     headquarters: "Kakore",
     division: "Kanpur",
     status: "active",
+    image: "https://en.wikipedia.org/wiki/Special:FilePath/Devkali_temple_Auraiya.jpg",
     description: "Auraiya is one of the highest literacy districts in Uttar Pradesh, boasting a 78.95% overall literacy rate. It is also an important petrochemical hub home to GAIL and NTPC at Dibiyapur.",
     about: "Auraiya district was carved out of Etawah in 1997. It is known for its high male literacy (86.11%) and female literacy (70.47%), placing it among the top 5 most educated districts in Uttar Pradesh.",
     census: {
@@ -198,7 +203,7 @@ const districts = [
     headquarters: "Ayodhya",
     division: "Ayodhya",
     status: "active",
-    image: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0d/Ayodhya_Ram_Mandir_Inauguration_Day_Picture.jpg/1280px-Ayodhya_Ram_Mandir_Inauguration_Day_Picture.jpg",
+    image: "https://en.wikipedia.org/wiki/Special:FilePath/Ayodhya_Ram_Mandir_Inauguration_Day_Picture.jpg",
     description: "Ayodhya (formerly Faizabad district) is the sacred birthplace of Lord Rama along the holy Saryu River. It is one of India's most venerated pilgrimage hubs and an epic center of cultural heritage.",
     about: "Ayodhya district features monumental temples including the Ram Janmabhoomi Mandir, Hanuman Garhi, and Kanak Bhawan. Census 2011 records a population of 2.47 million with a balanced sex ratio of 962.",
     census: {
@@ -226,6 +231,7 @@ const districts = [
     headquarters: "Azamgarh",
     division: "Azamgarh",
     status: "active",
+    image: "https://en.wikipedia.org/wiki/Special:FilePath/Black_Clay_Pottery_of_Nizamabad%2C_Azamgarh.jpg",
     description: "Azamgarh is celebrated for its rich literary, poetic, and cultural legacy, having produced renowned scholars like Rahul Sankrityayan, Shibli Nomani, and Kaifi Azmi. It boasts an exceptional sex ratio of 1019.",
     about: "Azamgarh has the second highest sex ratio in Uttar Pradesh (1019 females per 1000 males). As per Census 2011, it has a massive population of 4.61 million and is known for its brassware craft and powerloom cloth.",
     census: {
@@ -253,6 +259,7 @@ const districts = [
     headquarters: "Baghpat",
     division: "Meerut",
     status: "active",
+    image: "https://en.wikipedia.org/wiki/Special:FilePath/Trilok_Teerth_Dham_Bada_Gaon_Baghpat.jpg",
     description: "Baghpat, situated on the banks of the Yamuna in the National Capital Region (NCR), was originally one of the five villages (Vyaghraprastha) demanded by the Pandavas in the Mahabharata.",
     about: "Baghpat is an agricultural powerhouse known for sugarcane production and its close proximity to New Delhi. Census 2011 shows a literacy rate of 72.01% and an urban population of 21.12%.",
     census: {
@@ -310,6 +317,7 @@ const districts = [
     headquarters: "Ballia",
     division: "Azamgarh",
     status: "active",
+    image: "https://en.wikipedia.org/wiki/Special:FilePath/Surha_Tal_Ballia.jpg",
     description: "Ballia, known as 'Bagi Ballia' (Rebel Ballia), was the birthplace of freedom fighter Mangal Pandey and Chittu Pandey, who established an independent government here during the Quit India Movement in 1942.",
     about: "Ballia is the easternmost district of Uttar Pradesh, nestled between the Ganga and Ghaghra rivers. It has a high literacy rate of 70.94% and is famous for the Dadri Mela, the second largest cattle fair in India.",
     census: {
@@ -337,6 +345,7 @@ const districts = [
     headquarters: "Balrampur",
     division: "Devipatan",
     status: "active",
+    image: "https://en.wikipedia.org/wiki/Special:FilePath/Devi_Patan_Temple_Balrampur.jpg",
     description: "Balrampur, situated along the Rapti River on the Indo-Nepal border, is famous for the historic Pateshwari Devi temple (one of the 51 Shaktipeeths) in Tulsipur and the Suhelwa Wildlife Sanctuary.",
     about: "Balrampur was once the largest Taluqdari estate in Awadh. According to Census 2011, it has a population of 2.15 million, a high sex ratio of 928, and a rapidly expanding rural economy based on sugar and pulses.",
     census: {
@@ -364,6 +373,7 @@ const districts = [
     headquarters: "Banda",
     division: "Chitrakoot",
     status: "active",
+    image: "https://en.wikipedia.org/wiki/Special:FilePath/Kalinjar_Fort_Banda_UP.jpg",
     description: "Banda is located in the rugged Bundelkhand region along the Ken River. It is famous for the Shajar stone craft (dendritic agate), the historic Kalinjar Fort, and rich mineral wealth.",
     about: "Banda is a strategic district in southern Uttar Pradesh bordering Madhya Pradesh. Kalinjar Fort within the district withstood attacks by Mahmud Ghazni, Sher Shah Suri, and the Mughals.",
     census: {
@@ -391,6 +401,7 @@ const districts = [
     headquarters: "Barabanki",
     division: "Lucknow",
     status: "active",
+    image: "https://en.wikipedia.org/wiki/Special:FilePath/Dargah_Haji_Waris_Ali_Shah_Deva_Sharif_Barabanki.jpg",
     description: "Barabanki is known as the 'Gateway to Awadh', situated adjacent to Lucknow. It is celebrated for the Sufi shrine of Haji Waris Ali Shah at Deva Sharif and the historic Lodheshwar Mahadev temple.",
     about: "Barabanki district is a fertile agricultural region between the Ghaghra and Gomti rivers. It is India's leading producer of mentha oil (mint) and features a population of 3.26 million as per Census 2011.",
     census: {
@@ -418,7 +429,7 @@ const districts = [
     headquarters: "Bareilly",
     division: "Bareilly",
     status: "active",
-    image: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/Bareilly_Skyline.jpg/1280px-Bareilly_Skyline.jpg",
+    image: "https://en.wikipedia.org/wiki/Special:FilePath/Bareilly_Skyline.jpg",
     description: "Bareilly, situated in the Rohilkhand region on the Ramganga River, is famous for Zari-Zardozi embroidery, Surma (kohl), bamboo cane furniture (Bans-Bareilly), and the Ala Hazrat Dargah.",
     about: "Bareilly is a major counter-magnet city for the NCR and the administrative headquarters of Bareilly division. Census 2011 records a population of 4.45 million with 35.01% urban concentration.",
     census: {
@@ -446,6 +457,7 @@ const districts = [
     headquarters: "Basti",
     division: "Basti",
     status: "active",
+    image: "https://en.wikipedia.org/wiki/Special:FilePath/Basti_railway_station.jpg",
     description: "Basti is an ancient district mentioned in Vedic scriptures, situated between Ayodhya and Gorakhpur. It is known for its large sugar mills, bamboo crafts, and historical ties to the 1857 freedom struggle.",
     about: "Basti district headquarters is located on the Kuwano River. According to Census 2011, it has a high sex ratio of 963 and a population of 2.46 million predominantly engaged in agriculture and sugarcane cultivation.",
     census: {
@@ -473,6 +485,7 @@ const districts = [
     headquarters: "Gyanpur",
     division: "Varanasi",
     status: "active",
+    image: "https://en.wikipedia.org/wiki/Special:FilePath/Sitamarhi_Temple_Bhadohi.jpg",
     description: "Bhadohi, also known as Sant Ravidas Nagar, is Asia's largest handmade carpet manufacturing and export center, earning it the title 'Carpet City of India'.",
     about: "Bhadohi is the smallest district in Uttar Pradesh by geographical area (1,015 sq km) and has a very high population density of 1,555 people per sq km. Its hand-knotted carpets carry a protected GI (Geographical Indication) tag.",
     census: {
@@ -500,6 +513,7 @@ const districts = [
     headquarters: "Bijnor",
     division: "Moradabad",
     status: "active",
+    image: "https://en.wikipedia.org/wiki/Special:FilePath/Ganga_Barrage_Bijnor.jpg",
     description: "Bijnor is located in the foothills of the Himalayas along the Ganga River. It is associated with the Mahabharata (Mahatma Vidur's Kutir at Daranagar) and the freedom struggle.",
     about: "Bijnor is a prosperous agro-industrial district in western UP with extensive sugarcane and timber cultivation. It has a literacy rate of 68.48% and a population of 3.68 million as per Census 2011.",
     census: {
@@ -527,6 +541,7 @@ const districts = [
     headquarters: "Budaun",
     division: "Bareilly",
     status: "active",
+    image: "https://en.wikipedia.org/wiki/Special:FilePath/Jama_Masjid_Budaun.jpg",
     description: "Budaun is an ancient city that served as the capital of the Delhi Sultanate under Iltutmish. It is renowned for its historic Jama Masjid Shamsi (one of the largest mosques in India) and Sufi culture.",
     about: "Budaun is situated on the banks of the Sot River in the Rohilkhand region. It has a population of 3.68 million and is a major center for mentha farming, mustard crops, and zardozi embroidery.",
     census: {
@@ -554,6 +569,7 @@ const districts = [
     headquarters: "Bulandshahr",
     division: "Meerut",
     status: "active",
+    image: "https://en.wikipedia.org/wiki/Special:FilePath/Khurja_Pottery_Handicraft.jpg",
     description: "Bulandshahr, located in the NCR, is home to the famous ceramic center of Khurja ('Ceramic City of India') and the Narora Atomic Power Station along the Ganga.",
     about: "Bulandshahr is an industrial and dairy farming hub. As per Census 2011, it has a population of 3.50 million, a 68.88% literacy rate, and produces substantial quantities of grains and pottery.",
     census: {
@@ -581,6 +597,7 @@ const districts = [
     headquarters: "Chandauli",
     division: "Varanasi",
     status: "active",
+    image: "https://en.wikipedia.org/wiki/Special:FilePath/Rajdari_Waterfall_Chandauli.jpg",
     description: "Chandauli is popularly known as the 'Rice Bowl of Uttar Pradesh' (Dhan Ka Katora) due to its exceptional rice production facilitated by the Karamnasa and Chandraprabha rivers.",
     about: "Chandauli district includes the picturesque Chandraprabha Wildlife Sanctuary, Rajdari, and Devdari waterfalls. According to Census 2011, it has a literacy rate of 71.48% and an ST population of 2.14%.",
     census: {
@@ -608,6 +625,7 @@ const districts = [
     headquarters: "Chitrakoot (Karwi)",
     division: "Chitrakoot",
     status: "active",
+    image: "https://en.wikipedia.org/wiki/Special:FilePath/Ramghat_Chitrakoot_Mandakini.jpg",
     description: "Chitrakoot is a revered holy town in the Vindhya mountain range where Lord Rama, Sita, and Lakshmana spent eleven and a half years of their fourteen years of exile.",
     about: "Chitrakoot has the lowest population in Uttar Pradesh among major districts with 991,730 residents and the second lowest population density (308/sq km). It is famous for Kamadgiri, Bharat Milap, and Gupt Godavari.",
     census: {
@@ -635,6 +653,7 @@ const districts = [
     headquarters: "Deoria",
     division: "Gorakhpur",
     status: "active",
+    image: "https://en.wikipedia.org/wiki/Special:FilePath/Deoria_Railway_Station.jpg",
     description: "Deoria is located in eastern Uttar Pradesh near the Bihar border. It has one of the highest female-to-male sex ratios in the state at 1017 females per 1000 males.",
     about: "Deoria was once a premier sugarcane and sugar manufacturing hub with numerous sugar mills. Census 2011 records a 71.13% literacy rate and a population of 3.10 million.",
     census: {
@@ -662,6 +681,7 @@ const districts = [
     headquarters: "Etah",
     division: "Aligarh",
     status: "active",
+    image: "https://en.wikipedia.org/wiki/Special:FilePath/Kailash_Temple_Etah.jpg",
     description: "Etah is the birthplace of the legendary poet Amir Khusrau at Patiali and is famous for the Patna Bird Sanctuary and bell-metal Ghungroo/Ghanta handicraft industry at Jalesar.",
     about: "Etah district lies in western UP between the Ganga and Yamuna. It has a population of 1.77 million and a literacy rate of 70.81% as per Census 2011.",
     census: {
@@ -689,6 +709,7 @@ const districts = [
     headquarters: "Etawah",
     division: "Kanpur",
     status: "active",
+    image: "https://en.wikipedia.org/wiki/Special:FilePath/Etawah_Safari_Park.jpg",
     description: "Etawah is situated at the confluence of the Yamuna and Chambal rivers. It is famous for the National Chambal Sanctuary (gharials and dolphins), Etawah Safari Park, and exceptional educational institutions.",
     about: "Etawah ranks among the top 5 highest literacy districts in UP with 78.41% overall literacy (86.06% male, 69.61% female). It has historically produced prominent political leaders of India.",
     census: {
@@ -716,6 +737,7 @@ const districts = [
     headquarters: "Fatehgarh",
     division: "Kanpur",
     status: "active",
+    image: "https://en.wikipedia.org/wiki/Special:FilePath/Sankissa_Elephant_Capital.jpg",
     description: "Farrukhabad, located on the Ganga, is an ancient cultural city (Panchala in the Mahabharata) famous for Sankisa (Buddhist pilgrimage site), block printing, and potato farming.",
     about: "Farrukhabad is India's leading producer and trader of potatoes. As per Census 2011, it has a population of 1.89 million, a literacy rate of 69.04%, and a thriving zari-zardozi craft sector.",
     census: {
@@ -743,6 +765,7 @@ const districts = [
     headquarters: "Fatehpur",
     division: "Allahabad",
     status: "active",
+    image: "https://en.wikipedia.org/wiki/Special:FilePath/Bawani_Imli_Fatehpur.jpg",
     description: "Fatehpur lies between the holy rivers Ganga and Yamuna. It is historically famous for the 1857 revolt under Babu Gaya Prasad and the archaeological sites of Asothar and Renh.",
     about: "Fatehpur is a key agricultural district in the Lower Doab. According to Census 2011, it has a population of 2.63 million, a 67.43% literacy rate, and a sex ratio of 901.",
     census: {
@@ -770,6 +793,7 @@ const districts = [
     headquarters: "Firozabad",
     division: "Agra",
     status: "active",
+    image: "https://en.wikipedia.org/wiki/Special:FilePath/Glass_bangles_of_Firozabad.jpg",
     description: "Firozabad is globally known as 'Suhag Nagari' (the Glass City of India) for its massive glass blowing, chandelier manufacturing, and bangle industry.",
     about: "Firozabad district lies near Agra. Census 2011 records a population of 2.50 million with a high 33.40% urban population and 71.92% literacy rate.",
     census: {
@@ -825,6 +849,7 @@ const districts = [
     headquarters: "Ghaziabad",
     division: "Meerut",
     status: "active",
+    image: "https://en.wikipedia.org/wiki/Special:FilePath/Ghaziabad_Junction_railway_station.jpg",
     description: "Ghaziabad is known as the 'Gateway of Uttar Pradesh', being a key manufacturing, real estate, and industrial metropolis in the NCR with the highest population density in UP (3,971/sq km).",
     about: "Ghaziabad experienced a phenomenal 42.27% decadal population growth rate and has 67.55% urbanisation. Census 2011 reports a population of 4.68 million and a high literacy rate of 78.07%.",
     census: {
@@ -852,6 +877,7 @@ const districts = [
     headquarters: "Ghazipur",
     division: "Varanasi",
     status: "active",
+    image: "https://en.wikipedia.org/wiki/Special:FilePath/Tomb_of_Lord_Cornwallis_Ghazipur.jpg",
     description: "Ghazipur, situated along the holy Ganga in Purvanchal, is home to the world's largest legal opium factory (established 1820) and the tomb of British Governor-General Lord Cornwallis.",
     about: "Ghazipur has a strong agrarian foundation and a rich military tradition, having contributed thousands of soldiers and Param Vir Chakra awardees to the Indian Armed Forces. Sex ratio is 952.",
     census: {
@@ -879,6 +905,7 @@ const districts = [
     headquarters: "Gonda",
     division: "Devipatan",
     status: "active",
+    image: "https://en.wikipedia.org/wiki/Special:FilePath/Swaminarayan_Temple_Chhapaiya_Gonda.jpg",
     description: "Gonda is an ancient district situated in Devipatan division, home to the Swaminarayan Chhapaiya temple and the scenic Parvati Arga Bird Sanctuary.",
     about: "Gonda has a population of 3.43 million as per Census 2011. It has a high sex ratio of 921 and is a vital producer of sugarcane, rice, and pulses in the Tarai belt.",
     census: {
@@ -906,7 +933,7 @@ const districts = [
     headquarters: "Gorakhpur",
     division: "Gorakhpur",
     status: "active",
-    image: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b7/Gorakhnath_Temple_Gorakhpur.jpg/1280px-Gorakhnath_Temple_Gorakhpur.jpg",
+    image: "https://en.wikipedia.org/wiki/Special:FilePath/Gorakhnath_temple_Gorakhpur.jpg",
     description: "Gorakhpur, situated on the Rapti River, is the spiritual seat of the Nath monastic order at Gorakhnath Math, headquarters of the North Eastern Railway, and home to Gita Press — the world's largest publisher of Hindu religious texts.",
     about: "Gorakhpur is the commercial hub of eastern Uttar Pradesh with a population of 4.44 million. Census 2011 shows a literacy rate of 70.83% and a high sex ratio of 959.",
     census: {
@@ -934,6 +961,7 @@ const districts = [
     headquarters: "Hamirpur",
     division: "Chitrakoot",
     status: "active",
+    image: "https://en.wikipedia.org/wiki/Special:FilePath/Betwa_River_Bridge.jpg",
     description: "Hamirpur is situated at the confluence of the Yamuna and Betwa rivers in Bundelkhand. It is well-known for terracotta handicrafts and sand mining along riverbeds.",
     about: "Hamirpur has a population of 1.10 million and a low population density of 275 per sq km. Census 2011 records a 68.77% literacy rate.",
     census: {
@@ -961,6 +989,7 @@ const districts = [
     headquarters: "Hapur",
     division: "Meerut",
     status: "active",
+    image: "https://en.wikipedia.org/wiki/Special:FilePath/Garhmukteshwar_Ganga_Ghat_Hapur.jpg",
     description: "Hapur is the smallest district in UP by area (1,124 sq km) and is renowned as northern India's premier wholesale market for grain, jaggery (gur), and stainless steel pipe fabrication.",
     about: "Hapur is located in the NCR close to New Delhi. Census 2011 records a high literacy rate of 74.95% and a balanced agro-industrial economy.",
     census: {
@@ -988,6 +1017,7 @@ const districts = [
     headquarters: "Hardoi",
     division: "Lucknow",
     status: "active",
+    image: "https://en.wikipedia.org/wiki/Special:FilePath/Sandi_Bird_Sanctuary_Hardoi.jpg",
     description: "Hardoi, situated in central UP, is associated with the legend of Hiranyakashipu and Prahlada. It is home to the Sandi Bird Sanctuary (a Ramsar site) and extensive sugarcane tracts.",
     about: "Hardoi has the third largest geographical area among UP districts (5,986 sq km). It has a high Scheduled Caste population (31.14%) and a total population of 4.09 million.",
     census: {
@@ -1015,6 +1045,7 @@ const districts = [
     headquarters: "Hathras",
     division: "Aligarh",
     status: "active",
+    image: "https://en.wikipedia.org/wiki/Special:FilePath/Hathras_Qila_railway_station.jpg",
     description: "Hathras (formerly Mahamaya Nagar) is celebrated throughout India as 'Hing Nagari' for its legendary compounding and processing of asafoetida (hing), alongside gulal and carpet art.",
     about: "Hathras is an industrial and agrarian center in western UP with 1.56 million residents and a literacy rate of 71.59% according to Census 2011.",
     census: {
@@ -1042,6 +1073,7 @@ const districts = [
     headquarters: "Orai",
     division: "Jhansi",
     status: "active",
+    image: "https://en.wikipedia.org/wiki/Special:FilePath/Kalpi_Fort_Jalaun.jpg",
     description: "Jalaun is situated in the Bundelkhand plains along the Betwa River. Orai, the headquarters, is famous for handmade paper manufacturing and the historic Kalpi fort.",
     about: "Kalpi in Jalaun was the mint of Emperor Akbar and the base of Rani Lakshmibai during the 1857 war. Census 2011 reports a literacy rate of 73.74% and a population of 1.69 million.",
     census: {
@@ -1069,6 +1101,7 @@ const districts = [
     headquarters: "Jaunpur",
     division: "Varanasi",
     status: "active",
+    image: "https://en.wikipedia.org/wiki/Special:FilePath/Shahi_Bridge_Jaunpur.jpg",
     description: "Jaunpur, known as 'Shiraz-e-Hind', was the capital of the Sharqi Sultanate. It holds the proud #1 highest sex ratio in Uttar Pradesh (1024 females per 1000 males).",
     about: "Jaunpur is celebrated for its Sharqi architecture, including the Shahi Bridge and Atala Masjid, as well as its perfumery (attar) and radish crops. It has 4.49 million residents and a 71.55% literacy rate.",
     census: {
@@ -1096,7 +1129,7 @@ const districts = [
     headquarters: "Jhansi",
     division: "Jhansi",
     status: "active",
-    image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a6/Jhansi_fort.jpg/1280px-Jhansi_fort.jpg",
+    image: "https://en.wikipedia.org/wiki/Special:FilePath/Jhansi_fort.jpg",
     description: "Jhansi is immortalized in Indian history by the valor of Rani Lakshmibai during the 1857 War of Independence. It is the premier educational and railway gateway to Bundelkhand.",
     about: "Jhansi district houses the historic Jhansi Fort, Rani Mahal, and major medical and technical universities. Census 2011 reports a literacy rate of 75.05% and an urbanisation rate of 41.70%.",
     census: {
@@ -1124,6 +1157,7 @@ const districts = [
     headquarters: "Kannauj",
     division: "Kanpur",
     status: "active",
+    image: "https://en.wikipedia.org/wiki/Special:FilePath/Archaeological_Museum_Kannauj.jpg",
     description: "Kannauj, the 'Perfume Capital of India' (Itr Nagari), was the imperial capital of Emperor Harshavardhana in the 7th century. Its natural attars and rosewater are exported globally.",
     about: "Kannauj is situated along the Ganga River. According to Census 2011, it has a high literacy rate of 72.70% and a population of 1.66 million with extensive agro-processing industries.",
     census: {
@@ -1151,6 +1185,7 @@ const districts = [
     headquarters: "Mati (Akbarpur)",
     division: "Kanpur",
     status: "active",
+    image: "https://en.wikipedia.org/wiki/Special:FilePath/Bhitargaon_temple.jpg",
     description: "Kanpur Dehat (formerly Ramabai Nagar) is an agricultural and industrial belt surrounding Kanpur city, famous for the historical Parakhji Temple and leather manufacturing clusters.",
     about: "Kanpur Dehat has a high literacy rate of 75.05% and a population of 1.80 million. It is an important center for oilseeds, pulses, and grain trading in the Central Doab.",
     census: {
@@ -1178,7 +1213,7 @@ const districts = [
     headquarters: "Kanpur",
     division: "Kanpur",
     status: "active",
-    image: "https://en.wikipedia.org/wiki/Special:FilePath/Kanpur_City.jpg",
+    image: "https://en.wikipedia.org/wiki/Special:FilePath/JK_Temple_Kanpur.jpg",
     description: "Kanpur Nagar, known as the 'Manchester of the East' and 'Leather City of the World', is Uttar Pradesh's industrial heartland, home to prestigious institutions like IIT Kanpur and HBTI.",
     about: "Kanpur Nagar ranks #2 in Uttar Pradesh for literacy at 79.65% and has a 65.83% urbanisation rate. It is the commercial and industrial capital of UP with a population of 4.58 million.",
     census: {
@@ -1206,6 +1241,7 @@ const districts = [
     headquarters: "Kasganj",
     division: "Aligarh",
     status: "active",
+    image: "https://en.wikipedia.org/wiki/Special:FilePath/Soron_Shukarkshetra_Kasganj.jpg",
     description: "Kasganj (formerly Kanshiram Nagar) is situated along the holy Ganga and Kali rivers. It is famous for the Soron Sukar Kshetra pilgrimage site (Varaha Avatar) and grain markets.",
     about: "Kasganj district was created in 2008 from Etah. As per Census 2011, it has a population of 1.44 million, a literacy rate of 61.02%, and a thriving trade in agricultural commodities.",
     census: {
@@ -1233,6 +1269,7 @@ const districts = [
     headquarters: "Manjhanpur",
     division: "Allahabad",
     status: "active",
+    image: "https://en.wikipedia.org/wiki/Special:FilePath/Kaushambi_ruins_Ashoka_pillar.jpg",
     description: "Kaushambi was the legendary capital of the Vatsa Kingdom during the Buddha's time and a prominent Mahajanapada. It is an ancient Buddhist and Jain archaeological epicenter.",
     about: "Kaushambi has the highest Scheduled Caste percentage in UP at 34.72%. Located along the Yamuna near Prayagraj, it has a population of 1.60 million according to Census 2011.",
     census: {
@@ -1260,6 +1297,7 @@ const districts = [
     headquarters: "Padrauna",
     division: "Gorakhpur",
     status: "active",
+    image: "https://en.wikipedia.org/wiki/Special:FilePath/Parinirvana_Temple_Kushinagar.jpg",
     description: "Kushinagar is one of the four most sacred Buddhist pilgrimage destinations globally, where Gautama Buddha attained Parinirvana. It attracts thousands of international pilgrims annually.",
     about: "Kushinagar district lies on the Indo-Nepal and Bihar borders. Census 2011 records a population of 3.56 million, a high sex ratio of 961, and extensive sugar cultivation.",
     census: {
@@ -1287,6 +1325,7 @@ const districts = [
     headquarters: "Lakhimpur",
     division: "Lucknow",
     status: "active",
+    image: "https://en.wikipedia.org/wiki/Special:FilePath/Dudhwa_National_Park_Rhino.jpg",
     description: "Lakhimpur Kheri is the largest district in Uttar Pradesh by geographical area (7,680 sq km). It is home to Dudhwa National Park — India's premier tiger and rhino reserve along the Nepal border.",
     about: "Lakhimpur Kheri is UP's 'Sugar Bowl' with the highest number of large sugar mills in India. As per Census 2011, it has a population of 4.02 million and a notable 1.20% ST population (Tharu tribe).",
     census: {
@@ -1314,6 +1353,7 @@ const districts = [
     headquarters: "Lalitpur",
     division: "Jhansi",
     status: "active",
+    image: "https://en.wikipedia.org/wiki/Special:FilePath/Dashavatara_Temple_Deogarh_Lalitpur.jpg",
     description: "Lalitpur, surrounded by Madhya Pradesh on three sides, is famous for the 5th-century Gupta period Dashavatara Temple at Deogarh, ancient Jain temples, and uranium-bearing rock deposits.",
     about: "Lalitpur has the lowest population density in Uttar Pradesh (242 people per sq km) and the highest Scheduled Tribe percentage in UP (5.86% Sahariya tribe). Census 2011 records 1.22 million residents.",
     census: {
@@ -1369,6 +1409,7 @@ const districts = [
     headquarters: "Maharajganj",
     division: "Gorakhpur",
     status: "active",
+    image: "https://en.wikipedia.org/wiki/Special:FilePath/Sohagi_Barwa_Maharajganj.jpg",
     description: "Maharajganj shares an extensive international border with Nepal in the Tarai region. It contains the Sohagi Barwa Wildlife Sanctuary, home to royal Bengal tigers and leopards.",
     about: "Maharajganj is a vital transit corridor for Indo-Nepal bilateral trade through Sonauli. According to Census 2011, it has a population of 2.68 million and a sex ratio of 943.",
     census: {
@@ -1396,6 +1437,7 @@ const districts = [
     headquarters: "Mahoba",
     division: "Chitrakoot",
     status: "active",
+    image: "https://en.wikipedia.org/wiki/Special:FilePath/Sun_Temple_Rahila_Mahoba.jpg",
     description: "Mahoba is the legendary capital of the Chandela Rajputs, renowned for heroes Alha and Udal, granite stone hills, betel leaf (Paan) cultivation, and medieval artificial lakes.",
     about: "Mahoba has the lowest population of all 75 districts in Uttar Pradesh (875,958 residents). Located in Bundelkhand, it has a density of 279/sq km and a literacy rate of 65.29%.",
     census: {
@@ -1423,6 +1465,7 @@ const districts = [
     headquarters: "Mainpuri",
     division: "Agra",
     status: "active",
+    image: "https://en.wikipedia.org/wiki/Special:FilePath/Saman_Bird_Sanctuary_Mainpuri.jpg",
     description: "Mainpuri, named after sage Markandeya, is famous for its unique wooden Tarkashi (brass wire inlay) craft, tobacco processing, and the Saman Bird Sanctuary (a Ramsar site).",
     about: "Mainpuri is a key agrarian district in western UP. According to Census 2011, it has a population of 1.87 million and an impressive literacy rate of 75.99% (85.08% male literacy).",
     census: {
@@ -1478,6 +1521,7 @@ const districts = [
     headquarters: "Mau (Maunath Bhanjan)",
     division: "Azamgarh",
     status: "active",
+    image: "https://en.wikipedia.org/wiki/Special:FilePath/Mau_Junction_railway_station.jpg",
     description: "Mau is renowned as the textile and powerloom hub of eastern Uttar Pradesh, celebrated for producing traditional Banarasi-style sarees and fabrics.",
     about: "Mau has a very high sex ratio of 979 females per 1000 males and a literacy rate of 73.09%. Census 2011 records a population of 2.21 million along the Tamsa River.",
     census: {
@@ -1505,6 +1549,7 @@ const districts = [
     headquarters: "Meerut",
     division: "Meerut",
     status: "active",
+    image: "https://en.wikipedia.org/wiki/Special:FilePath/Augarnath_Temple_Meerut.jpg",
     description: "Meerut is the historic epicenter of the Indian Rebellion of 1857. It is known globally as the 'Sports City of India' for producing international cricket and athletic gear, as well as scissors and musical instruments.",
     about: "Meerut is a major educational and industrial city in the NCR with a high 51.07% urbanisation rate. As per Census 2011, it has a population of 3.44 million and a literacy rate of 72.84%.",
     census: {
@@ -1532,6 +1577,7 @@ const districts = [
     headquarters: "Mirzapur",
     division: "Mirzapur",
     status: "active",
+    image: "https://en.wikipedia.org/wiki/Special:FilePath/Wyndham_Falls_Mirzapur.jpg",
     description: "Mirzapur is famous for its hand-knotted woolen carpets, brassware industry, Vindhyavasini Devi temple (Shaktipeeth) at Vindhyachal, and the scenic Vindhya waterfalls (Wyndham, Sirsi).",
     about: "Mirzapur lies on the Ganga River, through which the Indian Standard Time (IST) meridian (82.5° E) passes at the Amravati intersection. Census 2011 records 2.50 million residents.",
     census: {
@@ -1559,6 +1605,7 @@ const districts = [
     headquarters: "Moradabad",
     division: "Moradabad",
     status: "active",
+    image: "https://en.wikipedia.org/wiki/Special:FilePath/Moradabad_Railway_Station.jpg",
     description: "Moradabad is world-renowned as 'Pital Nagari' (the Brass City) for its massive brass handicraft and electroplated metalware export industry to the USA, Europe, and Middle East.",
     about: "Moradabad is the second most populous district in Uttar Pradesh (4.77 million residents in 2011). Located on the Ramganga River, it has a high Muslim demographic percentage of 47.12%.",
     census: {
@@ -1586,6 +1633,7 @@ const districts = [
     headquarters: "Muzaffarnagar",
     division: "Saharanpur",
     status: "active",
+    image: "https://en.wikipedia.org/wiki/Special:FilePath/Shukratal_Muzaffarnagar.jpg",
     description: "Muzaffarnagar is known as the 'Sugar Bowl of India' and has one of the world's largest wholesale jaggery (gur) markets, along with prominent paper and steel rolling mills.",
     about: "Muzaffarnagar is an agricultural and industrial giant in western UP. As per Census 2011, it has a population of 4.14 million and a literacy rate of 69.12%.",
     census: {
@@ -1613,6 +1661,7 @@ const districts = [
     headquarters: "Pilibhit",
     division: "Bareilly",
     status: "active",
+    image: "https://en.wikipedia.org/wiki/Special:FilePath/Pilibhit_Tiger_Reserve.jpg",
     description: "Pilibhit is known as 'Bansuri Nagari' (Flute City) for handcrafting 95% of India's bamboo flutes. It is home to Pilibhit Tiger Reserve (a TX2 award-winning tiger conservation park) and the origin of the Gomti River (Gomat Taal).",
     about: "Pilibhit borders Nepal and Uttarakhand in the Tarai belt. It has a population of 2.03 million and is an important producer of sugarcane and timber.",
     census: {
@@ -1640,6 +1689,7 @@ const districts = [
     headquarters: "Pratapgarh (Bela)",
     division: "Allahabad",
     status: "active",
+    image: "https://en.wikipedia.org/wiki/Special:FilePath/Bhakti_Mandir_Mangarh_Pratapgarh.jpg",
     description: "Pratapgarh is famous across India as 'Aonla Nagari' (the Amla Capital) for its massive production of Indian gooseberries, murabba, and candies, alongside the historic Bhakti Dham at Mangarh.",
     about: "Pratapgarh has an outstanding sex ratio of 998 females per 1000 males, ranking #4 in UP. As per Census 2011, it has a population of 3.21 million and a literacy rate of 70.09%.",
     census: {
@@ -1695,6 +1745,7 @@ const districts = [
     headquarters: "Raebareli",
     division: "Lucknow",
     status: "active",
+    image: "https://en.wikipedia.org/wiki/Special:FilePath/Samaspur_Bird_Sanctuary_Raebareli.jpg",
     description: "Raebareli, situated on the Sai River, is a major industrial hub home to Modern Coach Factory (Indian Railways), ITI Limited, and prestigious institutions like AIIMS Raebareli, NIFT, and FDDI.",
     about: "Raebareli has a population of 3.41 million, a high sex ratio of 943, and a 30.26% Scheduled Caste population. Census 2011 records a 67.25% literacy rate.",
     census: {
@@ -1722,6 +1773,7 @@ const districts = [
     headquarters: "Rampur",
     division: "Moradabad",
     status: "active",
+    image: "https://en.wikipedia.org/wiki/Special:FilePath/Raza_Library_Rampur.jpg",
     description: "Rampur was a princely state celebrated for the Raza Library (housing rare Asian manuscripts), Hindustani classical music (Rampur-Sahaswan Gharana), Rampuri knives, and patch-work embroidery.",
     about: "Rampur is the only Muslim-majority district in Uttar Pradesh with 50.57% Muslim demographic according to Census 2011. It has a population of 2.34 million and a literacy rate of 53.34%.",
     census: {
@@ -1749,6 +1801,7 @@ const districts = [
     headquarters: "Saharanpur",
     division: "Saharanpur",
     status: "active",
+    image: "https://en.wikipedia.org/wiki/Special:FilePath/Shakumbhari_Devi_Temple_Saharanpur.jpg",
     description: "Saharanpur, situated near the Shivalik hills, is globally famous for exquisite teak and sheesham wood carving handicrafts ('Wood City of India') and the Islamic seminary Darul Uloom Deoband.",
     about: "Saharanpur is an agricultural and handicraft export powerhouse bordering Uttarakhand and Haryana. Census 2011 records a population of 3.47 million and a literacy rate of 70.49%.",
     census: {
@@ -1776,6 +1829,7 @@ const districts = [
     headquarters: "Sambhal (Bahjoi)",
     division: "Moradabad",
     status: "active",
+    image: "https://en.wikipedia.org/wiki/Special:FilePath/Kalki_Temple_Sambhal.jpg",
     description: "Sambhal (formerly Bhimnagar) is famous for its unique horn and bone handicraft items exported worldwide and historical temples including the ancient Kalki Vishnu Temple.",
     about: "Sambhal has a high Muslim demographic (51.60%) and strong agricultural trade in mentha, sugar, and livestock. Census 2011 records a population of 2.19 million.",
     census: {
@@ -1803,6 +1857,7 @@ const districts = [
     headquarters: "Khalilabad",
     division: "Basti",
     status: "active",
+    image: "https://en.wikipedia.org/wiki/Special:FilePath/Kabir_Chaura_Maghar.jpg",
     description: "Sant Kabir Nagar is named after the legendary 15th-century mystic poet-saint Kabir, who attained Samadhi at Maghar. Khalilabad is famous for brass utensils (Kansya craft) and handloom cloth.",
     about: "Sant Kabir Nagar includes the Bakhira Bird Sanctuary (Ramsar wetland site). Census 2011 records a high sex ratio of 972 and a population of 1.72 million.",
     census: {
@@ -1830,6 +1885,7 @@ const districts = [
     headquarters: "Shahjahanpur",
     division: "Bareilly",
     status: "active",
+    image: "https://en.wikipedia.org/wiki/Special:FilePath/Shahjahanpur_Railway_Station.jpg",
     description: "Shahjahanpur, founded during Mughal emperor Shah Jahan's reign, is revered as 'Shaheedon Ki Nagari' for martyrs Ram Prasad Bismil, Ashfaqullah Khan, and Thakur Roshan Singh (Kakori Conspiracy).",
     about: "Shahjahanpur is a prominent agricultural hub on the Garra and Khannaut rivers with large sugar mills, ordnance clothing factories, and carpet weaving units. Population is 3.01 million.",
     census: {
@@ -1857,6 +1913,7 @@ const districts = [
     headquarters: "Shamli",
     division: "Saharanpur",
     status: "active",
+    image: "https://en.wikipedia.org/wiki/Special:FilePath/Shamli_railway_station.jpg",
     description: "Shamli (formerly Prabuddhnagar) in the Upper Doab region of NCR is a vibrant center for sugarcane production, jaggery trade, and automobile leaf spring fabrication.",
     about: "Shamli district was created in 2011. Census 2011 records a population of 1.27 million and a literacy rate of 69.12% with close economic integration into the Delhi NCR grid.",
     census: {
@@ -1914,6 +1971,7 @@ const districts = [
     headquarters: "Navgarh",
     division: "Basti",
     status: "active",
+    image: "https://en.wikipedia.org/wiki/Special:FilePath/Kapilavastu_Piprahwa_Stupa.jpg",
     description: "Siddharthnagar is named after Prince Siddhartha (Gautama Buddha) and contains the archaeological ruins of ancient Kapilavastu (Piprahwa), where Buddha spent his youth.",
     about: "Siddharthnagar is world-famous for its aromatic 'Kalanamak Rice' (Buddha Rice), which holds a protected GI tag. Census 2011 records a high sex ratio of 976 and 2.56 million residents.",
     census: {
@@ -1941,6 +1999,7 @@ const districts = [
     headquarters: "Sitapur",
     division: "Lucknow",
     status: "active",
+    image: "https://en.wikipedia.org/wiki/Special:FilePath/Chakra_Tirth_Naimisharanya_Sitapur.jpg",
     description: "Sitapur is home to Naimisharanya (Neemsar) — one of the holiest Hindu pilgrim centers where 88,000 rishis performed penance and Maharishi Ved Vyas composed the 18 Puranas.",
     about: "Sitapur has the second highest Scheduled Caste population in UP (32.26%) and the second largest geographical area (5,743 sq km). Census 2011 records 4.48 million residents.",
     census: {
@@ -1968,6 +2027,7 @@ const districts = [
     headquarters: "Robertsganj",
     division: "Mirzapur",
     status: "active",
+    image: "https://en.wikipedia.org/wiki/Special:FilePath/Rihand_Dam_Sonbhadra.jpg",
     description: "Sonbhadra, the only district in India bordering 4 states (MP, Chhattisgarh, Jharkhand, Bihar), is the 'Energy Capital of India' with massive thermal power plants (NTPC Singrauli, Rihand Dam), aluminium plants (Hindalco), and coalfields.",
     about: "Sonbhadra is the second largest district in UP by area (6,905 sq km). It has the highest Scheduled Caste percentage (41.92%) and highest Scheduled Tribe population (20.70%) in UP.",
     census: {
@@ -1995,6 +2055,7 @@ const districts = [
     headquarters: "Sultanpur",
     division: "Ayodhya",
     status: "active",
+    image: "https://en.wikipedia.org/wiki/Special:FilePath/Sultanpur_junction_railway_station.jpg",
     description: "Sultanpur, situated on the Gomti River, is an ancient city traditionally founded as Kusabhavanpur by Lord Rama's son Kusha. It contains the Parijat tree and Victoria Manzil.",
     about: "Sultanpur has an impressive sex ratio of 983 females per 1000 males. As per Census 2011, it has a population of 3.80 million and a literacy rate of 69.27%.",
     census: {
@@ -2022,6 +2083,7 @@ const districts = [
     headquarters: "Unnao",
     division: "Lucknow",
     status: "active",
+    image: "https://en.wikipedia.org/wiki/Special:FilePath/Nawabganj_Bird_Sanctuary_Unnao.jpg",
     description: "Unnao, situated between Lucknow and Kanpur, is celebrated as 'Kalam aur Talwar Ki Dharti' (Land of Pen and Sword) for producing legendary poets (Nirala, Gaya Prasad Shukla) and freedom fighters (Raja Rao Ram Bux Singh).",
     about: "Unnao is home to the Nawabganj Bird Sanctuary (Shahid Chandra Shekhar Azad Bird Sanctuary) and major leather tanneries. Census 2011 records 3.11 million residents.",
     census: {
